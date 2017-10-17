@@ -1,1 +1,1 @@
-Welcome to the cbg-platform wiki!
+_Команда: Веселов, Кайсин, Шавкунов_
